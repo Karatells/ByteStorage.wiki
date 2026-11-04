@@ -28,6 +28,7 @@
 | Pattern Terminal | Shapeless: Terminal + book |
 | Pattern Encoding Terminal | Shapeless: Terminal + book + redstone |
 | Wireless Terminal | Shapeless: Terminal + ender pearl + diamond + redstone |
+| Auto-Transfer Card | Shaped: `RER / DCD / RGR` (R redstone, E ender pearl, D diamond, C Speed Card, G gold ingot) |
 
 ## Autocrafting
 
@@ -36,7 +37,7 @@
 | Pattern | Shapeless: paper + redstone + iron nugget |
 | Assembler | Shaped: `IPI / RTR / III` |
 | Speed Card (×2) | Shapeless: 2 redstone + nether quartz + iron ingot |
-| Pattern Provider | Shaped: `IRI / RHR / IRI` (`H` = hopper) |
+| Pattern Bus | Shaped: `IRI / RHR / IRI` (`H` = hopper) |
 
 ## Utility
 

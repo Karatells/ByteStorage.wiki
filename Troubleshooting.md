@@ -16,13 +16,13 @@
 
 - Missing base materials — the confirmation window lists them.
 - *No Assembler* / *no memory card in the Assembler*: crafting patterns need an Assembler with a buffer cell.
-- Processing patterns need a [Pattern Provider](Pattern-Provider) that **holds the pattern** and touches a machine.
+- Processing patterns need a [Pattern Bus](Pattern-Bus) that **holds the pattern** and touches a machine.
 
 ## Assembler is stuck
 
 Open it. The GUI shows the reason: no card, not enough resources, card busy or too small, network offline or full.
 
-## Pattern Provider does nothing
+## Pattern Bus does nothing
 
 - Is the machine adjacent on a face with an item handler?
 - Is the machine's input full or its output blocked?
@@ -41,7 +41,7 @@ See the table on [Scripting API → Errors](Scripting-API#errors). Fix the scrip
 - The network may be offline (the bus idles when offline).
 - `side("…")` returned `null`: wrong direction, or the neighbour has no inventory.
 - The interval might be long: check the interval shown in the terminal (the server enforces `minInterval`).
-- `side(dir, id)` returned `null`: no bus has that ID (case-sensitive), or the buses with that ID have no inventory on that side. Compare with the ID list in the terminal and `buses(id)`.
+- `side(dir, id)` returned `null`: no bus has that ID (case-sensitive), or the buses with that ID have no inventory on that side. Compare with the ID list in the Logic Bus GUI or the terminal, and `buses(id)`.
 - Use `log(…)` to see what the script sees.
 
 ## Build problems

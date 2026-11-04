@@ -17,10 +17,11 @@ An optional addon, **Simple Byte Storage: Scripting**, adds a Logic Bus and a Lo
 - [Network and Power](Network-and-Power) — controller, cables, energy, grid states
 - [Storage](Storage) — drives, cells, priority, whitelist
 - [Terminals](Terminals) — Terminal, Crafting Terminal
-- [Wireless Terminal](Wireless-Terminal)
+- [Network Controller GUI](Network-Controller) — stats screen and wireless slot
+- [Wireless Terminal](Wireless-Terminal) — binding, charging, Auto-Transfer upgrade
 - [Autocrafting](Autocrafting) — patterns, encoding, ordering, sub-crafts, queue
 - [Assembler](Assembler) — crafting-table patterns, speed cards
-- [Pattern Provider](Pattern-Provider) — machine (processing) crafts
+- [Pattern Bus](Pattern-Bus) — machine (processing) crafts
 - [I/O Bus](IO-Bus)
 - [JEI Integration](JEI-Integration)
 - [Guide Book](Guide-Book) — the in-game manual
